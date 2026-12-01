@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نماکاری با سمنت | طراحی و اجرای نمای کلاسیک در مزارشریف و افغانستان</title>
+  <meta name="description" content="اجرای تخصصی نماکاری با سمنت، ستون، سرستون، سردروازه، بالکن و کتاره در مزارشریف، ولایات اطراف و پروژه‌های بزرگ سراسر افغانستان. تماس و واتساپ: 0767604415" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Vazirmatn', 'Tahoma', 'sans-serif'],
+          },
+          colors: {
+            stonebg: '#F6F4EF',
+            slateink: '#131820',
+            slatecard: '#1C232E',
+            cement: '#647080',
+            gold: '#C9963B',
+            goldlight: '#E6BC6A',
+            wa: '#22C55E',
+            wadark: '#15803D',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background-color: #F6F4EF;
+      color: #131820;
+      overflow-x: hidden;
+    }
+    .hero-bg {
+      background: linear-gradient(180deg, rgba(15, 20, 28, 0.82) 0%, rgba(15, 20, 28, 0.72) 55%, rgba(15, 20, 28, 0.94) 100%),
+        url('https://lh3.googleusercontent.com/d/1h9Y1SXkThuZj-EUXgmnTk_XnltY2WfGb=w1400') center/cover no-repeat;
+    }
+    .glass-dark {
+      background: rgba(20, 26, 35, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(230, 188, 106, 0.22);
+    }
+    .photo-card img {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .photo-card:hover img {
+      transform: scale(1.05);
+    }
+    .filter-btn.active {
+      background-color: #131820;
+      color: #F6F4EF;
+      border-color: #C9963B;
+    }
+    .wa-pulse {
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55);
+      animation: pulseWa 2.2s infinite;
+    }
+    @keyframes pulseWa {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
+      70% { box-shadow: 0 0 0 14px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+    .modal-backdrop {
+      background: rgba(10, 14, 20, 0.92);
+      backdrop-filter: blur(8px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-slateink">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-slateink/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-gold to-amber-700 flex items-center justify-center text-slateink font-black text-lg shadow-lg">
+            ن
+          </div>
+          <div class="leading-tight">
+            <div class="text-white font-extrabold text-base sm:text-lg tracking-tight">نماکاری با سمنت</div>
+            <div class="text-goldlight text-xs font-medium" dir="ltr">@namakari_sement • 0767604415</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-200">
+          <a href="#gallery" class="hover:text-goldlight transition">گالری عکس‌ها (۳۰)</a>
+          <a href="#videos" class="hover:text-goldlight transition">ویدیوهای کار (۸)</a>
+          <a href="#services" class="hover:text-goldlight transition">خدمات و محدوده</a>
+          <a href="#consult" class="hover:text-goldlight transition">مشاوره رایگان</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2.5">
+          <a href="https://wa.me/93767604415?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%86%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%DB%8C%20%D8%A8%D8%A7%20%D8%B3%D9%85%D9%86%D8%AA%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%88%20%D8%B7%D8%B1%D8%AD%20%D9%86%D9%85%D8%A7%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%DB%8C%20%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-wa hover:bg-wadark text-white font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 rounded-xl transition shadow-lg">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+            <span>پیام در واتساپ</span>
+          </a>
+          <button id="mobileMenuBtn" type="button" aria-label="باز کردن منو"
+                  class="md:hidden p-2 rounded-lg text-slate-200 hover:bg-white/10 transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-slatecard border-t border-white/10 px-4 py-4 space-y-2">
+      <a href="#gallery" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">گالری عکس‌ها (۳۰ نمونه‌کار)</a>
+      <a href="#videos" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">ویدیوهای اجرای کار (۸ ویدیو)</a>
+      <a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">خدمات و محدوده کاری</a>
+      <a href="#consult" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">فرم مشاوره مستقیم واتساپ</a>
+      <a href="tel:+93767604415" class="block py-2.5 px-3 rounded-lg bg-gold/20 text-goldlight font-bold text-center" dir="ltr">تماس مستقیم: 0767604415</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero-bg relative text-white pt-14 pb-16 sm:pt-20 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-dark text-goldlight text-xs sm:text-sm font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-wa"></span>
+          <span>اجرای مستقیم در مزارشریف، ولایات اطراف و پروژه‌های بزرگ کشور</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-5">
+          نماکاری با سمنت؛
+          <span class="text-goldlight block mt-2">هنر دست، ماندگاری نسل‌ها</span>
+        </h1>
+
+        <p class="text-slate-200 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl">
+          طراحی و اجرای تخصصی نمای کلاسیک و رومی ساختمان، ستون و سرستون‌های گل‌دار، سردروازه قوسی، بالکن، کتاره و ابزارکاری دقیق سمنتی با رنگ طبیعی و استحکام بالا.
+          عکس ساختمان‌تان را در واتساپ بفرستید تا بهترین طرح مناسب بودجه و ساختار خانه‌تان را پیشنهاد بدهیم.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5 mb-10">
+          <a href="https://wa.me/93767604415?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85%20%D8%B9%DA%A9%D8%B3%20%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86%D9%85%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%86%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%DB%8C%20%D8%A8%D8%A7%20%D8%B3%D9%85%D9%86%D8%AA%20%D8%A8%D9%81%D8%B1%D8%B3%D8%AA%D9%85."
+             target="_blank" rel="noopener noreferrer"
+             class="wa-pulse inline-flex items-center gap-2.5 bg-wa hover:bg-wadark text-white font-extrabold text-sm sm:text-base px-6 sm:px-8 py-4 rounded-2xl transition shadow-xl">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+            <span>ارسال عکس خانه در واتساپ (مشاوره رایگان)</span>
+          </a>
+
+          <a href="tel:+93767604415"
+             class="inline-flex items-center gap-2 glass-dark hover:bg-white/15 text-white font-bold text-sm sm:text-base px-6 py-4 rounded-2xl transition">
+            <span>تماس مستقیم:</span>
+            <span dir="ltr" class="text-goldlight font-extrabold">0767604415</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Trust Highlights -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-4">
+        <div class="glass-dark rounded-2xl p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-black text-goldlight">۳۰+</div>
+          <div class="text-xs sm:text-sm text-slate-200 mt-1">عکس واقعی از پروژه‌های اجراشده</div>
+        </div>
+        <div class="glass-dark rounded-2xl p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-black text-goldlight">۸ ویدیو</div>
+          <div class="text-xs sm:text-sm text-slate-200 mt-1">فیلم واقعی مراحل کار و ظرافت اجرا</div>
+        </div>
+        <div class="glass-dark rounded-2xl p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-black text-goldlight">مزارشریف + ولایات</div>
+          <div class="text-xs sm:text-sm text-slate-200 mt-1">ولایات اطراف و پروژه‌های بزرگ کل کشور</div>
+        </div>
+        <div class="glass-dark rounded-2xl p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-black text-goldlight">پاسخ سریع</div>
+          <div class="text-xs sm:text-sm text-slate-200 mt-1">مشاوره و برآورد مستقیم در واتساپ</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section (30 Branded Real Photos) -->
+  <section id="gallery" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="inline-block text-xs font-bold tracking-wide text-gold bg-gold/15 px-3 py-1 rounded-full mb-2">گالری نمونه‌کارهای واقعی</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-slateink">۳۰ عکس واقعی از پروژه‌های نماکاری با سمنت</h2>
+        <p class="text-cement text-sm sm:text-base mt-2">روی هر عکس بزنید تا با کیفیت کامل ببینید و همان طرح را با یک کلیک در واتساپ سفارش دهید.</p>
+      </div>
+      <div class="text-xs sm:text-sm font-semibold text-slateink bg-white px-4 py-2 rounded-xl border border-stone-200 shadow-sm self-start md:self-auto">
+        نمایش <span id="photoCount" class="text-gold font-black">۳۰</span> نمونه‌کار
+      </div>
+    </div>
+
+    <!-- Category Filter Bar -->
+    <div id="filterBar" class="flex flex-wrap gap-2 mb-8">
+      <button type="button" data-cat="همه" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink transition">همه (۳۰)</button>
+      <button type="button" data-cat="نماهای کامل" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink hover:border-gold transition">نماهای کامل</button>
+      <button type="button" data-cat="سردروازه و ورودی" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink hover:border-gold transition">سردروازه و ورودی</button>
+      <button type="button" data-cat="ستون و سرستون" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink hover:border-gold transition">ستون و سرستون</button>
+      <button type="button" data-cat="بالکن و کتاره" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink hover:border-gold transition">بالکن و کتاره</button>
+      <button type="button" data-cat="ابزار و جزئیات" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink hover:border-gold transition">ابزار و جزئیات</button>
+      <button type="button" data-cat="مراحل اجرا" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-stone-300 bg-white text-slateink hover:border-gold transition">مراحل اجرا</button>
+    </div>
+
+    <!-- Photo Grid -->
+    <div id="photoGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5"></div>
+
+    <!-- Mid-page WhatsApp Banner -->
+    <div class="mt-10 rounded-3xl bg-slateink text-white p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 border border-gold/30 shadow-xl">
+      <div>
+        <h3 class="text-xl sm:text-2xl font-extrabold text-goldlight">طرح دلخواه‌تان را بین عکس‌ها دیدید؟</h3>
+        <p class="text-slate-300 text-sm sm:text-base mt-1.5">کافی است در واتساپ پیام بدهید و عکس ساختمان‌تان را بفرستید؛ طراحی، جزئیات اجرا و زمان‌بندی را شفاف برایتان می‌گوییم.</p>
+      </div>
+      <a href="https://wa.me/93767604415?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%86%D9%85%D9%88%D9%86%D9%87%E2%80%8C%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%AF%DB%8C%D8%AF%D9%85%20%D9%88%20%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%BE%D8%B1%D9%88%DA%98%D9%87%E2%80%8C%D8%A7%D9%85%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D8%A8%DA%AF%DB%8C%D8%B1%D9%85."
+         target="_blank" rel="noopener noreferrer"
+         class="shrink-0 inline-flex items-center gap-2 bg-wa hover:bg-wadark text-white font-extrabold px-6 py-3.5 rounded-2xl transition shadow-lg">
+        <span>شروع گفتگو در واتساپ</span>
+        <span dir="ltr" class="bg-black/20 px-2 py-0.5 rounded-lg text-xs">0767604415</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Video Showcase Section (8 QA-Verified Branded Videos) -->
+  <section id="videos" class="py-14 sm:py-20 bg-slateink text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="inline-block text-xs font-bold tracking-wide text-goldlight bg-gold/20 px-3 py-1 rounded-full mb-2">ویدیوهای واقعی از محل کار</span>
+          <h2 class="text-2xl sm:text-4xl font-black">۸ ویدیوی اجرای واقعی و ظرافت دست استادکار</h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-2">از شکل‌گیری ابزار کلکین و سرستون تا نمای کامل ساختمان؛ کیفیت کار را در ویدیوهای واقعی ببینید.</p>
+        </div>
+        <a href="https://www.instagram.com/namakari_sement/" target="_blank" rel="noopener noreferrer"
+           class="text-xs sm:text-sm font-bold text-goldlight hover:underline self-start md:self-auto">
+          دیدن ریلزهای بیشتر در اینستاگرام ←
+        </a>
+      </div>
+
+      <div id="videoGrid" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Services & Coverage Area -->
+  <section id="services" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="inline-block text-xs font-bold text-gold bg-gold/15 px-3 py-1 rounded-full mb-2">تخصص و محدوده فعالیت</span>
+      <h2 class="text-2xl sm:text-4xl font-black text-slateink">چه کارهایی انجام می‌دهیم و کجاها فعال هستیم؟</h2>
+      <p class="text-cement text-sm sm:text-base mt-2">تمام کارها با سمنت باکیفیت، اجرای دستی دقیق و ماندگاری بالا در برابر گرما، سرما و بارندگی اجرا می‌شود.</p>
+    </div>
+
+    <!-- 6 Services -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+      <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm hover:border-gold transition">
+        <div class="w-11 h-11 rounded-xl bg-slateink text-goldlight flex items-center justify-center font-black text-lg mb-4">۱</div>
+        <h3 class="font-extrabold text-lg text-slateink mb-2">نمای کامل ساختمان (کلاسیک و رومی)</h3>
+        <p class="text-sm text-cement leading-relaxed">طراحی و اجرای یکپارچه نمای ساختمان‌های چندطبقه و حویلی‌ها با تناسب دقیق ستون، پیشانی و قاب‌بندی.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm hover:border-gold transition">
+        <div class="w-11 h-11 rounded-xl bg-slateink text-goldlight flex items-center justify-center font-black text-lg mb-4">۲</div>
+        <h3 class="font-extrabold text-lg text-slateink mb-2">سردروازه و ورودی قوسی</h3>
+        <p class="text-sm text-cement leading-relaxed">ساخت سردروازه‌های باشکوه قوسی و چهارگوش همراه با پایه‌های نقش‌دار، کتیبه و ابزارکاری مقاوم.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm hover:border-gold transition">
+        <div class="w-11 h-11 rounded-xl bg-slateink text-goldlight flex items-center justify-center font-black text-lg mb-4">۳</div>
+        <h3 class="font-extrabold text-lg text-slateink mb-2">ستون و سرستون‌های گل‌دار</h3>
+        <p class="text-sm text-cement leading-relaxed">تراش و حکاکی برجسته روی ستون‌های گرد و چهارگوش با طرح‌های گلبرگی، پیچک و کلاسیک.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm hover:border-gold transition">
+        <div class="w-11 h-11 rounded-xl bg-slateink text-goldlight flex items-center justify-center font-black text-lg mb-4">۴</div>
+        <h3 class="font-extrabold text-lg text-slateink mb-2">بالکن، کتاره و نرده سمنتی</h3>
+        <p class="text-sm text-cement leading-relaxed">اجرای بالکن‌های قوسی و صاف، کتاره‌های مستحکم سمنتی و شبکه‌های هندسی برجسته.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm hover:border-gold transition">
+        <div class="w-11 h-11 rounded-xl bg-slateink text-goldlight flex items-center justify-center font-black text-lg mb-4">۵</div>
+        <h3 class="font-extrabold text-lg text-slateink mb-2">قاب‌بندی کلکین و ابزار خطی</h3>
+        <p class="text-sm text-cement leading-relaxed">خط‌کشی صاف و دقیق دور کلکین‌ها، حاشیه‌های هندسی بالای دیوار و پیشانی ساختمان.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm hover:border-gold transition">
+        <div class="w-11 h-11 rounded-xl bg-slateink text-goldlight flex items-center justify-center font-black text-lg mb-4">۶</div>
+        <h3 class="font-extrabold text-lg text-slateink mb-2">گل‌بری، کتیبه و حروف برجسته</h3>
+        <p class="text-sm text-cement leading-relaxed">اجرای کتیبه‌های برجسته مثل «ماشاءالله»، نام ساختمان، گل‌های بادبزنی و تزئینات ویژه.</p>
+      </div>
+    </div>
+
+    <!-- Coverage Box -->
+    <div class="rounded-3xl bg-gradient-to-l from-slateink to-slatecard text-white p-6 sm:p-9 border border-gold/30 shadow-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+        <div class="lg:col-span-1">
+          <span class="text-xs font-bold text-goldlight uppercase">محدوده پوشش خدمات</span>
+          <h3 class="text-2xl font-black mt-1">مزارشریف، ولایات اطراف و پروژه‌های کلان کشور</h3>
+        </div>
+        <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="text-goldlight font-extrabold text-sm mb-1">۱. مزارشریف و بلخ</div>
+            <p class="text-xs text-slate-300 leading-relaxed">بازدید حضوری، مشاوره و اجرای تمام پروژه‌های کوچک و بزرگ در شهر مزارشریف و ولسوالی‌ها.</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="text-goldlight font-extrabold text-sm mb-1">۲. ولایات اطراف</div>
+            <p class="text-xs text-slate-300 leading-relaxed">پذیرش و اجرای پروژه در ولایات همجوار و شمال کشور (سمنگان، جوزجان، سرپل، قندوز و بغلان).</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="text-goldlight font-extrabold text-sm mb-1">۳. سایر ولایات (پروژه بزرگ)</div>
+            <p class="text-xs text-slate-300 leading-relaxed">برای ساختمان‌های بزرگ، مارکت‌ها و پروژه‌های کلان، تیم مجرب ما به سایر ولایات نیز اعزام می‌شود.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct WhatsApp Consultation Form -->
+  <section id="consult" class="py-14 sm:py-20 bg-stone-200/60 border-t border-stone-300/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-xl border border-stone-200 p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <span class="inline-block text-xs font-bold text-wadark bg-wa/15 px-3.5 py-1 rounded-full mb-2">ارتباط مستقیم بدون واسطه</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slateink">درخواست مشاوره رایگان در واتساپ</h2>
+          <p class="text-cement text-sm sm:text-base mt-2">مشخصات کوتاه پروژه‌تان را انتخاب کنید تا پیام آماده مستقیم در واتساپ <span dir="ltr" class="font-bold text-slateink">0767604415</span> باز شود.</p>
+        </div>
+
+        <form id="waForm" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="clientName" class="block text-sm font-bold text-slateink mb-1.5">نام شما</label>
+              <input id="clientName" type="text" placeholder="مثلاً: احمد یا استاد..."
+                     class="w-full rounded-xl border border-stone-300 px-4 py-3 text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20" />
+            </div>
+            <div>
+              <label for="clientCity" class="block text-sm font-bold text-slateink mb-1.5">موقعیت پروژه</label>
+              <select id="clientCity"
+                      class="w-full rounded-xl border border-stone-300 px-4 py-3 text-sm bg-white focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20">
+                <option value="مزارشریف (بلخ)">مزارشریف (بلخ)</option>
+                <option value="ولایات اطراف (سمنگان، جوزجان، سرپل، قندوز، بغلان)">ولایات اطراف (سمنگان، جوزجان، سرپل، قندوز، بغلان)</option>
+                <option value="پروژه بزرگ در ولایت دیگر">پروژه بزرگ در ولایت دیگر</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="serviceType" class="block text-sm font-bold text-slateink mb-1.5">نوع کار مورد نیاز</label>
+              <select id="serviceType"
+                      class="w-full rounded-xl border border-stone-300 px-4 py-3 text-sm bg-white focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20">
+                <option value="نمای کامل ساختمان">نمای کامل ساختمان</option>
+                <option value="سردروازه و ورودی قوسی">سردروازه و ورودی قوسی</option>
+                <option value="ستون، سرستون و بالکن">ستون، سرستون و بالکن</option>
+                <option value="کتاره و ابزارکاری دور کلکین">کتاره و ابزارکاری دور کلکین</option>
+                <option value="مشاوره و انتخاب طرح مناسب">مشاوره و انتخاب طرح مناسب</option>
+              </select>
+            </div>
+            <div>
+              <label for="floorsCount" class="block text-sm font-bold text-slateink mb-1.5">تعداد طبقه یا اندازه تقریبی</label>
+              <input id="floorsCount" type="text" placeholder="مثلاً: دو طبقه، یا یک سردروازه"
+                     class="w-full rounded-xl border border-stone-300 px-4 py-3 text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20" />
+            </div>
+          </div>
+
+          <div>
+            <label for="clientNotes" class="block text-sm font-bold text-slateink mb-1.5">توضیحات بیشتر (اختیاری)</label>
+            <textarea id="clientNotes" rows="3" placeholder="اگر طرح خاصی مد نظرتان است یا زمان شروع کار را می‌دانید بنویسید..."
+                      class="w-full rounded-xl border border-stone-300 px-4 py-3 text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button type="submit"
+                    class="flex-1 inline-flex items-center justify-center gap-2.5 bg-wa hover:bg-wadark text-white font-extrabold text-base px-6 py-4 rounded-2xl transition shadow-lg">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+              <span>ارسال مستقیم به واتساپ (0767604415)</span>
+            </button>
+            <button id="copyPhoneBtn" type="button"
+                    class="inline-flex items-center justify-center gap-2 bg-stone-100 hover:bg-stone-200 text-slateink font-bold text-sm px-5 py-4 rounded-2xl border border-stone-300 transition">
+              <span>کپی شماره تماس</span>
+            </button>
+          </div>
+          <p id="formToast" class="hidden text-center text-sm font-bold text-wadark bg-wa/10 py-2.5 rounded-xl"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Official Social Channels -->
+  <footer class="bg-slateink text-slate-300 pt-12 pb-24 sm:pb-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <div class="text-white font-black text-xl">نماکاری با سمنت</div>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+            اجرای حرفه‌ای نمای کلاسیک، ستون، سرستون، بالکن، کتاره و ابزارهای برجسته سمنتی در مزارشریف، ولایات اطراف و پروژه‌های بزرگ افغانستان.
+          </p>
+          <div class="mt-4 inline-flex items-center gap-2 bg-white/5 px-3.5 py-2 rounded-xl border border-gold/30 text-goldlight text-sm font-bold" dir="ltr">
+            0767604415 | @namakari_sement
+          </div>
+        </div>
+
+        <div>
+          <div class="text-white font-bold text-base mb-3">صفحات رسمی ما</div>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="https://wa.me/93767604415" target="_blank" rel="noopener noreferrer" class="hover:text-wa transition">واتساپ مستقیم: 0767604415</a></li>
+            <li><a href="https://www.instagram.com/namakari_sement/" target="_blank" rel="noopener noreferrer" class="hover:text-goldlight transition">اینستاگرام: @namakari_sement</a></li>
+            <li><a href="https://www.tiktok.com/@namakari_sement" target="_blank" rel="noopener noreferrer" class="hover:text-goldlight transition">تیک‌تاک: @namakari_sement</a></li>
+            <li><a href="https://www.facebook.com/111296057308810" target="_blank" rel="noopener noreferrer" class="hover:text-goldlight transition">فیسبوک اول: نماکاری با سمنت</a></li>
+            <li><a href="https://www.facebook.com/1320949424446139" target="_blank" rel="noopener noreferrer" class="hover:text-goldlight transition">فیسبوک دوم: نماکاری موسوی</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="text-white font-bold text-base mb-3">دسترسی سریع</div>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#gallery" class="hover:text-goldlight transition">گالری ۳۰ عکس واقعی</a></li>
+            <li><a href="#videos" class="hover:text-goldlight transition">۸ ویدیوی اجرای کار</a></li>
+            <li><a href="#services" class="hover:text-goldlight transition">خدمات و محدوده کاری</a></li>
+            <li><a href="#consult" class="hover:text-goldlight transition">فرم مشاوره رایگان واتساپ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+        <div>© ۱۴۰۵ نماکاری با سمنت — تمامی نمونه‌کارها واقعی و متعلق به تیم اجرایی ما است.</div>
+        <div dir="ltr" class="text-goldlight font-semibold">نماکاری با سمنت | @namakari_sement | 0767604415</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/93767604415?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%86%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%DB%8C%20%D8%A8%D8%A7%20%D8%B3%D9%85%D9%86%D8%AA%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="پیام مستقیم در واتساپ"
+     class="fixed bottom-5 left-5 z-40 wa-pulse inline-flex items-center gap-2.5 bg-wa hover:bg-wadark text-white font-extrabold text-sm px-5 py-3.5 rounded-full shadow-2xl transition">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span>واتساپ سریع</span>
+  </a>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="photoModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-3 sm:p-6">
+    <div class="relative w-full max-w-4xl bg-slatecard rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-white/10">
+        <div>
+          <div id="modalPhotoTitle" class="text-white font-bold text-sm sm:text-base"></div>
+          <div id="modalPhotoMeta" class="text-goldlight text-xs mt-0.5"></div>
+        </div>
+        <button id="closePhotoModal" type="button" aria-label="بستن"
+                class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-lg font-bold transition">✕</button>
+      </div>
+
+      <div class="relative bg-black flex items-center justify-center max-h-[70vh] overflow-hidden">
+        <img id="modalPhotoImg" src="" alt="" class="max-h-[70vh] w-auto object-contain" />
+        <button id="prevPhotoBtn" type="button" aria-label="عکس قبلی"
+                class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 hover:bg-gold text-white flex items-center justify-center text-xl transition">‹</button>
+        <button id="nextPhotoBtn" type="button" aria-label="عکس بعدی"
+                class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 hover:bg-gold text-white flex items-center justify-center text-xl transition">›</button>
+      </div>
+
+      <div class="p-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 bg-slateink">
+        <span class="text-xs text-slate-300">همین طرح را برای ساختمان‌تان می‌خواهید؟ مستقیم در واتساپ بفرستید:</span>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer"
+           class="w-full sm:w-auto text-center bg-wa hover:bg-wadark text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition">
+          سفارش این طرح در واتساپ
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Player Modal -->
+  <div id="videoModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-3 sm:p-6">
+    <div class="relative w-full max-w-2xl bg-slatecard rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-white/10">
+        <div>
+          <div id="modalVideoTitle" class="text-white font-bold text-sm sm:text-base"></div>
+          <div class="text-goldlight text-xs mt-0.5" dir="ltr">نماکاری با سمنت | @namakari_sement | 0767604415</div>
+        </div>
+        <button id="closeVideoModal" type="button" aria-label="بستن ویدیو"
+                class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-lg font-bold transition">✕</button>
+      </div>
+
+      <div class="bg-black w-full aspect-[9/14] sm:aspect-video max-h-[68vh]">
+        <iframe id="modalVideoFrame" src="" class="w-full h-full border-0" allow="autoplay; fullscreen" allowfullscreen title="پخش ویدیوی نماکاری با سمنت"></iframe>
+      </div>
+
+      <div class="p-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 bg-slateink">
+        <a id="modalVideoDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="text-xs text-goldlight hover:underline">
+          باز کردن ویدیو در پنجره جداگانه ↗
+        </a>
+        <a id="modalVideoWaLink" href="#" target="_blank" rel="noopener noreferrer"
+           class="w-full sm:w-auto text-center bg-wa hover:bg-wadark text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition">
+          مشاوره برای کار مشابه در واتساپ
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PHOTOS = [
+      { id: '1h9Y1SXkThuZj-EUXgmnTk_XnltY2WfGb', title: 'نمای روبروی ساختمان با کتاره‌های قوسی', cat: 'نماهای کامل' },
+      { id: '1BPMCdpI127OpZaBhI3-fBvmzYW9XSHYB', title: 'نمای جانبی ساختمان با ستون و بالکن قوسی', cat: 'نماهای کامل' },
+      { id: '1cJrFU5SKZu1nZc7pcMsqBX9fFaIOHpCY', title: 'نمای مایل ساختمان با باغچه و کتاره بالکن', cat: 'نماهای کامل' },
+      { id: '1P2lTkWj_2Em4m-2_YJMRnAGorKB56akP', title: 'نمای سفید با شبکه هندسی طلایی', cat: 'نماهای کامل' },
+      { id: '14dccLExAc8JaFLuVr5rG2n0w7RdQ_Ln_', title: 'سردروازه قوسی سمنتی با پایه چهارگوش', cat: 'سردروازه و ورودی' },
+      { id: '1rOR6hORrlz74UrC02RC0BEBXg15N31yi', title: 'نمای نزدیک سردروازه قوسی و شبکه فلزی', cat: 'سردروازه و ورودی' },
+      { id: '1OJ8oEZHcEy8NgA7yrtwWmfaFi-2G5hdb', title: 'سردروازه قوسی تکمیل و رنگ‌شده', cat: 'سردروازه و ورودی' },
+      { id: '1RJ0-OpOyd2KpX1OH5HIUe6xkBFy4Pshz', title: 'ستون نقش‌دار در ورودی زیر پیشانی', cat: 'ستون و سرستون' },
+      { id: '1atTCbKmhG-NmtMN7eI2ollW-HwPWU7or', title: 'ستون گرد گلبرگی کلاسیک', cat: 'ستون و سرستون' },
+      { id: '1XV18cmbwwALw3bGFyr_G-5M86232CmMr', title: 'پایه چهارگوش نقش‌دار بالکن در جریان کار', cat: 'بالکن و کتاره' },
+      { id: '1l8L6MIg6_grXZzaF8skaJ38ES7SQtVKE', title: 'گل سمنتی بادبزنی با پیچک برجسته', cat: 'ابزار و جزئیات' },
+      { id: '16qe7fBkl9-lAYsrDymXr_x7Wx50NesiJ', title: 'حاشیه هندسی سمنتی بالای دیوار', cat: 'ابزار و جزئیات' },
+      { id: '1BgAfXekAAQI4rPpOjkhMwtSO8YWDYNJf', title: 'قاب سمنتی چهارگوش با نقش هندسی گوشه', cat: 'ابزار و جزئیات' },
+      { id: '162AtQhllKtCfg0HrVA01cs0g6Ej_QV60', title: 'ابزار خطی دور کلکین در جریان کار', cat: 'مراحل اجرا' },
+      { id: '1odLYxvZA2ReVQEgtRNnDS0El4YMh3gOZ', title: 'نمای خام ساختمان با برجستگی مرکزی', cat: 'مراحل اجرا' },
+      { id: '1St3_E-sa4k519lN4CSO1TbKNoW7iilmD', title: 'نمای خام با حروف برجسته سمنتی', cat: 'مراحل اجرا' },
+      { id: '1LVWJWZlT2aSQnubzHS3Ciuc3WXM9eUyr', title: 'ستون نقش‌دار و راهزینه ورودی منزل', cat: 'ستون و سرستون' },
+      { id: '15f83DU7EEJiFjsZofvjxF_iJo0eEUDgc', title: 'جزئیات گل‌بری برجسته روی بدنه ستون', cat: 'ابزار و جزئیات' },
+      { id: '1Ni03vCY9_IKPhJUvpiLvq_19LxGXyw9Z', title: 'انحنای بالکن قوسی و نرده‌های سمنتی', cat: 'بالکن و کتاره' },
+      { id: '1VFAGJ6ejWP-k2nqKhgMSSWjGMTOvzRqo', title: 'ستون و حاشیه هندسی بالکن طبقه بالا', cat: 'بالکن و کتاره' },
+      { id: '1nN0dOtJ7qdIna-_RASZhaU97De6d0Z48', title: 'کتاره‌کاری و شبکه برجسته سمنتی بالکن', cat: 'بالکن و کتاره' },
+      { id: '1Ld-dOtIOyBMI-eaezwRZHPH3KAKwW3G-', title: 'سردروازه قوسی کلاسیک در مرحله اجرا', cat: 'سردروازه و ورودی' },
+      { id: '1-AaZXwGi1j5imKoo6TIB7wmvjAbBppDE', title: 'قوس و ابزارکاری پیشانی سردروازه', cat: 'سردروازه و ورودی' },
+      { id: '1Za7_E99BVVo8ewry8wQo3UOhyPkx_JdO', title: 'نمای کامل سردروازه و پایه سمنتی', cat: 'سردروازه و ورودی' },
+      { id: '1UB4Y-1z_w2P8NYDb0QzZgOGw5meRWZJO', title: 'تزئینات قاب و حاشیه دروازه سمنتی', cat: 'سردروازه و ورودی' },
+      { id: '1Iuk-R7OwU70VBBMv8WoCwwyW90OU7-39', title: 'نمای بیرونی سردروازه و ستون‌های کناری', cat: 'سردروازه و ورودی' },
+      { id: '1bRQM3peMxNnbb19uJEGnKlzF6Tii_MBf', title: 'ستون‌های جفت نقش‌دار ایوان ورودی', cat: 'ستون و سرستون' },
+      { id: '1Y8GUdu2KcDBWhJpKTZRYkXlBJPPKjVnu', title: 'ستون چهارگوش با نقوش برجسته سمنتی', cat: 'ستون و سرستون' },
+      { id: '1uuf4FFkZQe_74FxQtQBYYOW6K_pP1PIC', title: 'سرستون کلاسیک با گل‌بری عمیق دست‌ساز', cat: 'ستون و سرستون' },
+      { id: '1ep7bGSV3EVivlf9fHXz7vM2PPLLX0o6J', title: 'زاویه نزدیک ظرافت تراش سرستون سمنتی', cat: 'ابزار و جزئیات' },
+    ];
+
+    const VIDEOS = [
+      { id: '1dCB6XJ3dyB_j_05ALD4582bVoGFdbMDf', poster: '1c-c-dpOrs-Rmo-RPHx1_esq0Vzl4aOPp', title: 'معرفی کامل نمونه‌کارها و انتخاب طرح نما', dur: '۰۱:۰۰' },
+      { id: '1GcGfVymgBadnie9i3bUCTwqKg8_fQxk3', poster: '1IImmI0Gp4MdS5kB_AYXCimUCJZpywr5q', title: 'چند نمای سمنتی اجراشده در مزارشریف', dur: '۰۱:۰۰' },
+      { id: '1tm8y3u8tZ3h_SADwph0NeWwzGcMnJvYc', poster: '167tqCkf3DWM0-9M0ZxZ3ZWOvy_XNLEii', title: 'اجرای بالکن، کتاره و نرده کلاسیک سمنتی', dur: '۰۰:۱۹' },
+      { id: '1biNKEvIzgkY1-EumVcwzS2bbF3tFAwNj', poster: '1UCU8lZk_YrEklW6WMd3LlyeQbWulvayC', title: 'ظرافت حکاکی و نقش برجسته روی سرستون', dur: '۰۰:۱۸' },
+      { id: '17pWO7NJmSpsu7JWlzLtvjSuGir23ba13', poster: '1gyEMa1uV3AMa60M95Cn_nh-SueGAp9dd', title: 'جزئیات ظریف ابزارکاری نمای سمنتی', dur: '۰۰:۱۷' },
+      { id: '13HM8N8OfYHZfWxgWYFi0x-sERvdF_g7M', poster: '19Jw8hp5CBi6TPviqNXZw0PmjUqvX2i5N', title: 'ابزار کلکین؛ مرحله به مرحله با سمنت', dur: '۰۰:۱۶' },
+      { id: '1JXR-gauob0mjYKhvJnHNIr7dA8aJD2sV', poster: '1Czjlyc7D1kmvPA37lC4h3sTaJLMQlyqE', title: 'نمای واقعی بالکن قوسی و ستون‌های پرکار', dur: '۰۰:۱۵' },
+      { id: '1hZ0Dv07e4tyvN6pwQSf6DbdzHZIVdLVx', poster: '1gdpX7KObxUYDCdbHYfugiiUBsS-_rT4W', title: 'جزئیاتی که از دور دیده نمی‌شوند', dur: '۰۰:۱۰' },
+    ];
+
+    const imgUrl = (id, size = 900) => `https://lh3.googleusercontent.com/d/${id}=w${size}`;
+    const fallbackUrl = (id, size = 900) => `https://drive.google.com/thumbnail?id=${id}&sz=w${size}`;
+
+    let currentCategory = 'همه';
+    let filteredPhotos = [...PHOTOS];
+    let activePhotoIdx = 0;
+
+    const photoGrid = document.getElementById('photoGrid');
+    const photoCount = document.getElementById('photoCount');
+    const videoGrid = document.getElementById('videoGrid');
+
+    function toPersianDigits(num) {
+      return String(num).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    function renderPhotos() {
+      filteredPhotos = currentCategory === 'همه'
+        ? [...PHOTOS]
+        : PHOTOS.filter((p) => p.cat === currentCategory);
+
+      photoCount.textContent = toPersianDigits(filteredPhotos.length);
+      photoGrid.innerHTML = '';
+
+      filteredPhotos.forEach((p, idx) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'photo-card group relative text-right rounded-2xl overflow-hidden bg-slatecard border border-stone-200 shadow-sm hover:shadow-xl transition focus:outline-none focus:ring-2 focus:ring-gold';
+        card.innerHTML = `
+          <div class="aspect-[3/4] w-full overflow-hidden bg-slate-800">
+            <img src="${imgUrl(p.id, 720)}" alt="${p.title}" loading="lazy"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fallbackUrl(p.id, 720)}';}"
+                 class="w-full h-full object-cover" />
+          </div>
+          <div class="absolute top-2.5 right-2.5 bg-slateink/80 backdrop-blur-sm text-goldlight text-[11px] font-bold px-2.5 py-1 rounded-lg border border-gold/30">
+            ${p.cat}
+          </div>
+          <div class="p-3 bg-white">
+            <div class="text-xs sm:text-sm font-bold text-slateink line-clamp-1">${p.title}</div>
+          </div>
+        `;
+        card.addEventListener('click', () => openPhotoModal(idx));
+        photoGrid.appendChild(card);
+      });
+    }
+
+    function renderVideos() {
+      videoGrid.innerHTML = '';
+      VIDEOS.forEach((v) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'group relative text-right rounded-2xl overflow-hidden bg-slatecard border border-white/10 hover:border-gold/60 shadow-lg transition focus:outline-none focus:ring-2 focus:ring-gold';
+        card.innerHTML = `
+          <div class="relative aspect-[9/14] w-full overflow-hidden bg-black">
+            <img src="${imgUrl(v.poster, 640)}" alt="${v.title}" loading="lazy"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fallbackUrl(v.poster, 640)}';}"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90 group-hover:opacity-100" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+            <div class="absolute top-2.5 left-2.5 bg-black/70 text-white text-[11px] font-bold px-2 py-0.5 rounded-md border border-white/15">
+              ${v.dur}
+            </div>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gold/95 group-hover:bg-wa text-slateink group-hover:text-white flex items-center justify-center shadow-2xl transition transform group-hover:scale-110">
+                <svg class="w-6 h-6 fill-current -mr-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 p-3">
+              <div class="text-xs sm:text-sm font-bold text-white leading-snug line-clamp-2">${v.title}</div>
+            </div>
+          </div>
+        `;
+        card.addEventListener('click', () => openVideoModal(v));
+        videoGrid.appendChild(card);
+      });
+    }
+
+    // Filter Buttons
+    document.querySelectorAll('#filterBar .filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#filterBar .filter-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCategory = btn.dataset.cat;
+        renderPhotos();
+      });
+    });
+
+    // Photo Lightbox
+    const photoModal = document.getElementById('photoModal');
+    const modalPhotoImg = document.getElementById('modalPhotoImg');
+    const modalPhotoTitle = document.getElementById('modalPhotoTitle');
+    const modalPhotoMeta = document.getElementById('modalPhotoMeta');
+    const modalWaLink = document.getElementById('modalWaLink');
+
+    function updatePhotoModal() {
+      const p = filteredPhotos[activePhotoIdx];
+      if (!p) return;
+      modalPhotoImg.dataset.fb = '';
+      modalPhotoImg.src = imgUrl(p.id, 1400);
+      modalPhotoImg.onerror = () => {
+        if (!modalPhotoImg.dataset.fb) {
+          modalPhotoImg.dataset.fb = '1';
+          modalPhotoImg.src = fallbackUrl(p.id, 1400);
+        }
+      };
+      modalPhotoImg.alt = p.title;
+      modalPhotoTitle.textContent = p.title;
+      modalPhotoMeta.textContent = `${p.cat} • عکس ${toPersianDigits(activePhotoIdx + 1)} از ${toPersianDigits(filteredPhotos.length)}`;
+      const msg = encodeURIComponent(`سلام، از سایت نماکاری با سمنت پیام می‌دهم. طرح «${p.title}» را دیدم و می‌خواهم برای کار مشابه مشاوره بگیرم.`);
+      modalWaLink.href = `https://wa.me/93767604415?text=${msg}`;
+    }
+
+    function openPhotoModal(idx) {
+      activePhotoIdx = idx;
+      updatePhotoModal();
+      photoModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePhotoModalFn() {
+      photoModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closePhotoModal').addEventListener('click', closePhotoModalFn);
+    document.getElementById('prevPhotoBtn').addEventListener('click', () => {
+      activePhotoIdx = (activePhotoIdx - 1 + filteredPhotos.length) % filteredPhotos.length;
+      updatePhotoModal();
+    });
+    document.getElementById('nextPhotoBtn').addEventListener('click', () => {
+      activePhotoIdx = (activePhotoIdx + 1) % filteredPhotos.length;
+      updatePhotoModal();
+    });
+    photoModal.addEventListener('click', (e) => {
+      if (e.target === photoModal) closePhotoModalFn();
+    });
+
+    // Video Modal
+    const videoModal = document.getElementById('videoModal');
+    const modalVideoTitle = document.getElementById('modalVideoTitle');
+    const modalVideoFrame = document.getElementById('modalVideoFrame');
+    const modalVideoDriveLink = document.getElementById('modalVideoDriveLink');
+    const modalVideoWaLink = document.getElementById('modalVideoWaLink');
+
+    function openVideoModal(v) {
+      modalVideoTitle.textContent = v.title;
+      modalVideoFrame.src = `https://drive.google.com/file/d/${v.id}/preview`;
+      modalVideoDriveLink.href = `https://drive.google.com/file/d/${v.id}/view`;
+      const msg = encodeURIComponent(`سلام، ویدیوی «${v.title}» را در سایت نماکاری با سمنت دیدم و می‌خواهم برای پروژه مشابه مشاوره بگیرم.`);
+      modalVideoWaLink.href = `https://wa.me/93767604415?text=${msg}`;
+      videoModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideoModalFn() {
+      videoModal.classList.add('hidden');
+      modalVideoFrame.src = '';
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeVideoModal').addEventListener('click', closeVideoModalFn);
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) closeVideoModalFn();
+    });
+
+    // Escape key closes modals
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!photoModal.classList.contains('hidden')) closePhotoModalFn();
+        if (!videoModal.classList.contains('hidden')) closeVideoModalFn();
+      } else if (!photoModal.classList.contains('hidden')) {
+        if (e.key === 'ArrowLeft') {
+          activePhotoIdx = (activePhotoIdx + 1) % filteredPhotos.length;
+          updatePhotoModal();
+        } else if (e.key === 'ArrowRight') {
+          activePhotoIdx = (activePhotoIdx - 1 + filteredPhotos.length) % filteredPhotos.length;
+          updatePhotoModal();
+        }
+      }
+    });
+
+    // Mobile Menu
+    const mobileMenu = document.getElementById('mobileMenu');
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // WhatsApp Consultation Form
+    const waForm = document.getElementById('waForm');
+    const formToast = document.getElementById('formToast');
+
+    waForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim() || 'مشتری محترم';
+      const city = document.getElementById('clientCity').value;
+      const service = document.getElementById('serviceType').value;
+      const floors = document.getElementById('floorsCount').value.trim() || 'مشخص نشده';
+      const notes = document.getElementById('clientNotes').value.trim();
+
+      let text = `سلام استاد محترم، از سایت نماکاری با سمنت پیام می‌دهم.\n`;
+      text += `• نام: ${name}\n`;
+      text += `• موقعیت پروژه: ${city}\n`;
+      text += `• نوع کار: ${service}\n`;
+      text += `• تعداد طبقه / اندازه: ${floors}`;
+      if (notes) text += `\n• توضیحات: ${notes}`;
+
+      const url = `https://wa.me/93767604415?text=${encodeURIComponent(text)}`;
+      formToast.textContent = 'در حال باز کردن واتساپ با پیام آماده شما...';
+      formToast.classList.remove('hidden');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    // Copy Phone Button
+    document.getElementById('copyPhoneBtn').addEventListener('click', () => {
+      const phone = '0767604415';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(phone).catch(() => {});
+      } else {
+        const tmp = document.createElement('textarea');
+        tmp.value = phone;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        document.body.removeChild(tmp);
+      }
+      formToast.textContent = 'شماره تماس 0767604415 کپی شد.';
+      formToast.classList.remove('hidden');
+    });
+
+    // Initial render
+    renderPhotos();
+    renderVideos();
+  </script>
+</body>
+</html>
